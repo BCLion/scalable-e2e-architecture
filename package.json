@@ -1,0 +1,23 @@
+{
+  "name": "@impact-demo/saucedemo-core",
+  "version": "1.0.0",
+  "description": "Reusable Playwright core library for Saucedemo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://us-central1-npm.pkg.dev"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "typescript": "^5.0.0"
+  }
+}
